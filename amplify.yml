@@ -1,0 +1,2 @@
+version: 1
+frontend: {phases: {build: {commands: ["echo sin build"]}}, artifacts: {baseDirectory: /, files: ["**/*"]}}
